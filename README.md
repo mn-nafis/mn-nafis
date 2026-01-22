@@ -1,8 +1,10 @@
 # 🤖 Nawfeesh Mohamed
 
-**`Robotics Software Engineer (Autonomy / Perception / Real-World Deployment)`**
+**`Robotics & AI Software Engineer | Autonomy · Perception · Real-World Deployment`**
 
-I'm a robotics software engineer based in London. I build autonomy and perception systems for real-world robots, from mission-level behavior frameworks to LiDAR and vision-based detection pipelines. I enjoy working with ROS, C++, and Python, as well as deploying AI models on embedded hardware and debugging robots in the field. Always excited to work on systems that bridge intelligent software and physical machines.
+Robotics & AI Software Engineer based in London with nearly 3 years of experience building and deploying real-world robotic systems. I specialize in ROS-based autonomy architectures, mission-level behaviour control, and applied AI for perception, including LiDAR and computer vision pipelines.
+
+My work spans the full lifecycle of robotic systems from system design and simulation to embedded deployment, performance optimization, and on-robot debugging in real-world environments. I enjoy owning complex systems end-to-end and turning research-grade ideas into robust, production-ready software.
 <p align="left">
       <a href="https://www.linkedin.com/in/mn-nawfeesh/">
           <img alt="LinkedIn" title="Connect on LinkedIn" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
