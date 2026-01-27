@@ -46,7 +46,7 @@ Real-time 3D pedestrian detection pipeline for autonomous mobile robots.
 Optimized inference and communication latency, achieving high-accuracy detection with real-time performance on Jetson hardware.
 [![Watch the video](https://img.youtube.com/vi/e2sAG1Yh-k8/maxresdefault.jpg)](https://youtu.be/e2sAG1Yh-k8)
 
-### 🎲 YOLOv8 “Shut the Box” Vision System | Python / OpenCV
+### 🎲 Computer Vision System | Python / OpenCV / YOLOv8
 Custom-trained YOLOv8 pipeline for real-time game-state detection.  
 Built custom dataset and achieved high-accuracy inference at low latency.
 [![Watch the video](https://img.youtube.com/vi/ejVSiaCLGQk/maxresdefault.jpg)]( https://youtu.be/ejVSiaCLGQk)
