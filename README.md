@@ -35,17 +35,21 @@ My work spans the full lifecycle of robotic systems from system design and simul
 
 ## 🚀 Selected Projects
 
-### 🧩 Behavior Tree Action Manager — ROS2 / C++
-Mission-level autonomy framework connecting high-level mission intent to low-level robot actions.  
-Parallel execution, fault recovery, and improved mission robustness in real-world deployment.
+### Reactive safety-critical decision-making system | ROS / BehaviorTree.CPP.  
+State management and high-level planning system for autonomous vehicle simulation using ROS and BehaviorTree.CPP v4. 
+The system ensures safety by monitoring core sensors (battery, temperature, GPS, network, emergency stop) and dynamically managing navigation tasks through a modular planner.
+[![Watch the video](https://img.youtube.com/vi/bjEhq5JayF4/maxresdefault.jpg)](https://youtu.be/bjEhq5JayF4)
 
-### 🚶 3D LiDAR Pedestrian Detection — ROS2 / TensorRT
+
+### 🚶 3D LiDAR Pedestrian Detection | ROS2 / TensorRT
 Real-time 3D pedestrian detection pipeline for autonomous mobile robots.  
 Optimized inference and communication latency, achieving high-accuracy detection with real-time performance on Jetson hardware.
+[![Watch the video](https://img.youtube.com/vi/e2sAG1Yh-k8/maxresdefault.jpg)](https://youtu.be/e2sAG1Yh-k8)
 
-### 🎲 YOLOv8 “Shut the Box” Vision System — Python / OpenCV
+### 🎲 YOLOv8 “Shut the Box” Vision System | Python / OpenCV
 Custom-trained YOLOv8 pipeline for real-time game-state detection.  
 Built custom dataset and achieved high-accuracy inference at low latency.
+[![Watch the video](https://img.youtube.com/vi/ejVSiaCLGQk/maxresdefault.jpg)]( https://youtu.be/ejVSiaCLGQk)
 
 <!---
 
